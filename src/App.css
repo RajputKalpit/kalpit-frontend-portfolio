@@ -1,0 +1,109 @@
+.banner__tag{
+    font-size: 3rem;
+    line-height: 6rem;
+}
+
+.banner__title{
+    font-size: 12rem;
+    line-height: 100%;
+    font-weight: 600;
+    overflow: hidden;
+}
+
+.banner__title span{
+    display: inline-block;
+}
+
+*::selection{
+    background-color: rgb(0, 195, 255);
+    color: black;
+}
+
+.about__left{
+    font-size: 4.5rem;
+    line-height: 4.5rem;
+}
+
+.bottom-line{
+    display: block;
+    height: 5px;
+    background-color: #fff;
+    position: relative;
+    top: 10px;
+}
+
+.skills{
+    min-height: 100vh;
+}
+
+.skills__title,.projects__title{
+    font-size: 7rem;
+    line-height: calc(100% + 20px);
+}
+
+.skills__title .line{overflow: hidden;}
+
+.skills__cards{
+    display: flex;
+    gap: 50px;
+    margin-top: 230px;
+    justify-content: space-between;
+}
+
+.skills__card{
+    width: 30%;
+    aspect-ratio: 11/10;
+    position: relative;
+    border-radius: 20px; 
+    background-color: #0a0a0a;
+    border: 1px solid #1d1d1d;
+    padding: 50px;
+    color: #fff;
+
+}
+
+.skills__card h3{
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.skills__card ul{
+    padding-left: 2rem;
+}
+
+.skills__card li{
+    font-size: 1.3rem;
+    list-style: disc;
+    margin-bottom: 1rem;
+}
+
+.skills__card-01{
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    rotate: 10deg;
+    transform-origin: bottom;
+    z-index: 3;
+    top: 7rem;
+}
+
+.skills__card-02{
+    z-index: 2;
+}
+
+.skills__card-03{
+    position: relative;
+    left: -50%;
+    transform: translateX(50%);
+    rotate: -10deg;
+    transform-origin: bottom;
+    z-index: 1;
+}
+
+.about__scroll-img{
+    height: 250px;
+    width: 250px;
+    position: absolute;
+    bottom: 50px;
+    opacity: .5;
+}
